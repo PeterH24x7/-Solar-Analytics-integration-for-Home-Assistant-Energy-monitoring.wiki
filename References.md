@@ -1,4 +1,4 @@
-For others that might want to do something similar, these are the links I used to learn more about Home Assistant's YAML working:
+For others that might want to do something similar, these are the links used to learn more about Home Assistant's YAML working and the Solar Analytics public API:
 
 **Home Assistant Introduction to Energy Management**
 
