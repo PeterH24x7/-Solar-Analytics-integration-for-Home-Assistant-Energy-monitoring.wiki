@@ -1,4 +1,4 @@
-Adding a 2nd (or more) Solar Analytics device with it's own integration to Home Assistant is possible.
+Adding a 2nd (or more) Solar Analytics device with its own integration to Home Assistant is possible.
 
 First choose the configuration version required for the 2nd instance (or a copy with a different filename to your first instance - e.g. **solar_analytics2.yaml**), then:
  
